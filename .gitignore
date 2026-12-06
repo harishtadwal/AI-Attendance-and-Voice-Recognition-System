@@ -35,10 +35,10 @@ pnpm-debug.log*
 .npm/
 
 # Keep package manifests tracked:
-# package.json
-# package-lock.json
-# yarn.lock
-# pnpm-lock.yaml
+package.json
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
 
 # Build output
 .next/

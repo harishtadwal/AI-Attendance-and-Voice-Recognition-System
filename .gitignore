@@ -1,15 +1,97 @@
-.env
-.vscode
 
-
-*.pyc
+# ==============================
+# Python
+# ==============================
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
 
+# Virtual environments
 venv/
+env/
+.venv/
+ENV/
 
-.streamlit/
-
-
+# Python packaging
+build/
 dist/
+*.egg-info/
+.eggs/
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
 # Node.js
+# ==============================
 node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.npm/
+
+# Keep package manifests tracked:
+# package.json
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
+
+# Build output
+.next/
+.nuxt/
+dist/
+build/
+coverage/
+
+# ==============================
+# Streamlit
+# ==============================
+.streamlit/secrets.toml
+
+# ==============================
+# Environment variables / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==============================
+# IDE / Editors
+# ==============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==============================
+# Logs
+# ==============================
+*.log
+logs/
+
+# ==============================
+# Temporary files
+# ==============================
+*.tmp
+*.bak
+*.temp
+
+# ==============================
+# Database files (review before ignoring)
+# ==============================
+*.sqlite
+*.sqlite3
+*.db
